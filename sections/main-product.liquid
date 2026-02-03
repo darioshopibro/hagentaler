@@ -585,6 +585,16 @@
                   this.targetDiv2.style.backgroundColor = color;
                 }
 
+                // Update color rectangle in gallery (second position) - pure background color
+                const colorRectSlide = document.querySelector('.custom_color_rectangle_inner');
+                const colorRectThumb = document.querySelector('.custom_color_rect_thumb_inner');
+                if (colorRectSlide) {
+                  colorRectSlide.style.backgroundColor = color;
+                }
+                if (colorRectThumb) {
+                  colorRectThumb.style.backgroundColor = color;
+                }
+
                 // Show paint can image in large gallery (left side) if available
                 const thumbInner = document.querySelector('.custom_swatch_thumb_inner');
                 if (imageUrl) {
